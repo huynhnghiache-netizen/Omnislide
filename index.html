@@ -21,7 +21,8 @@
   #cover .ttl { font-size: 58px; } #cover .sub { font: 800 23px/1.3 'Be Vietnam Pro', sans-serif; margin: 12px 0 8px; color: #3a2410; } #cover .mon { font: 700 21px 'Be Vietnam Pro', sans-serif; color: #7a4a1c; margin-bottom: 14px; }
   #members { left: 190px; top: 22px; width: 900px; padding: 22px 40px 26px; }
   #members .cols { display: flex; justify-content: center; gap: 70px; margin-top: 14px; } #members ol { list-style: none; width: 340px; } #members li { font: 800 25px/1 'Be Vietnam Pro', sans-serif; padding: 7px 0; border-bottom: 2px dashed rgba(90,58,30,.4); display: flex; gap: 14px; align-items: center; } #members li i { font: 400 34px/1 'VT323', monospace; font-style: normal; color: #fff4d6; background: #b3321a; border: 3px solid #5a1608; min-width: 40px; text-align: center; padding: 2px 0; }
-  #endb { left: 24px; top: 20px; width: 840px; padding: 18px 28px 22px; }
+  #endb { left: 24px; top: 20px; width: 680px; padding: 18px 28px 22px; text-align: center; } #endb .tx2 { font: 800 24px/1.4 'Be Vietnam Pro', sans-serif; margin-top: 8px; }
+  .sign { position: absolute; left: 560px; top: 548px; z-index: 24; max-width: 640px; text-align: center; font: 400 30px/1.1 'VT323', monospace; color: #fff4d6; background: #5a3a1e; border: 4px solid #2c1a0a; box-shadow: inset 0 0 0 2px #c9964a, 0 5px 0 rgba(0,0,0,.4); padding: 6px 16px; opacity: 0; transition: opacity .6s; pointer-events: none; } .sign.on { opacity: 1; }
   #endb .ttl { font-size: 42px; margin-bottom: 8px; } #endb .row { display: flex; gap: 22px; align-items: center; } #endb .tx { flex: 1; font: 700 20px/1.4 'Be Vietnam Pro', sans-serif; } #endb .tx ol { margin: 6px 0 0 22px; } #endb .tx li { margin: 3px 0; } .k { color: #b3321a; }
   #ribbon { position: absolute; left: 350px; bottom: 22px; width: 900px; transform: translateY(16px); z-index: 25; background: #b3321a; border: 5px solid #5a1608; box-shadow: 0 6px 0 #3a0e04, inset 0 3px 0 rgba(255,255,255,.2); color: #fff4d6; font: 400 30px/1.15 'VT323', monospace; letter-spacing: 1px; padding: 8px 26px; opacity: 0; transition: opacity .8s, transform .8s; pointer-events: none; text-align: center; } #ribbon.on { opacity: 1; transform: none; }
   .photo { position: relative; flex: none; width: 330px; background: #fff8e4; border: 4px solid #5a3a1e; padding: 8px 8px 10px; box-shadow: 0 6px 0 rgba(0,0,0,.3); transform: rotate(1.4deg); } .photo img { display: block; width: 100%; height: 250px; object-fit: cover; background: #2a1a0a; } .photo img.ct { object-fit: contain; } .photo .cap { font: italic 700 15px/1.3 'Be Vietnam Pro', sans-serif; color: #5a3a1e; text-align: center; margin-top: 8px; }
@@ -54,7 +55,7 @@
   </div>
 
   <div class="board" id="members">
-    <div class="ttl">THÀNH VIÊN NHÓM (ĐOÀN THỦY THỦ)</div>
+    <div class="ttl">THÀNH VIÊN NHÓM</div>
     <div class="cols">
       <ol><li><i>1</i>Huỳnh Nghĩa</li><li><i>2</i>Khải An</li><li><i>3</i>Khánh Liêm</li><li><i>4</i>Bảo Châu</li><li><i>5</i>Hoàn My</li></ol>
       <ol><li><i>6</i>Bảo Ngân</li><li><i>7</i>Đăng Khoa</li><li><i>8</i>Ngọc Hân</li><li><i>9</i>Huỳnh Minh Quân</li><li><i>10</i>Chi Hiếu</li></ol>
@@ -62,17 +63,11 @@
   </div>
 
   <div class="board" id="endb">
-    <div class="ttl">CẬP BẾN: HOÀNG SA LÀ CỦA VIỆT NAM</div>
-    <div class="row">
-      <div class="tx">
-        <div><span class="k">Khẳng định:</span> Hoàng Sa là <span class="k">máu thịt thiêng liêng</span> không thể tách rời của Tổ quốc.</div>
-        <div style="margin-top:8px"><span class="k">Trách nhiệm học sinh Đà Nẵng:</span></div>
-        <ol><li>Học tập tốt, nắm vững lịch sử chủ quyền biển đảo.</li><li>Lan tỏa thông tin đúng, phản bác luận điệu xuyên tạc.</li><li>Tự hào tiếp nối truyền thống giữ nước của cha ông.</li></ol>
-      </div>
-      <div class="photo" style="width:290px"><img src="img/tauca.jpg" alt="Tàu cá Đà Nẵng" style="height:205px"><div class="cap">Tàu cá ngư dân Đà Nẵng bên Nhà trưng bày Hoàng Sa</div></div>
-    </div>
+    <div class="ttl">CẢM ƠN CÁC BẠN ĐÃ LẮNG NGHE!</div>
+    <div class="tx2">Hoàng Sa là <span class="k">máu thịt thiêng liêng</span> không thể tách rời của Tổ quốc Việt Nam.</div>
   </div>
   <div id="ribbon">HOÀN THÀNH HẢI TRÌNH – CẢM ƠN THẦY/CÔ VÀ CÁC BẠN ĐÃ LẮNG NGHE!</div>
+  <div class="sign" id="place"></div>
 
   <div id="info"><div id="ibox"><div id="xb" title="Đóng (Esc)">X</div><div class="ttl" id="ititle"></div><div class="body"><ul id="ilist"></ul><div class="photo"><img id="iimg" alt=""><div class="cap" id="icap"></div></div></div></div></div>
 
@@ -97,14 +92,14 @@ const rgb = (a) => 'rgb(' + (a[0] | 0) + ',' + (a[1] | 0) + ',' + (a[2] | 0) + '
 
 // ================= nội dung =================
 const SL = [
-  { n: 'Cảng Đà Nẵng', kind: 'cover' },
-  { n: 'Đoàn thủy thủ', kind: 'members' },
+  { n: 'Sơn Trà – Tiên Sa', kind: 'cover' },
+  { n: 'Thành viên nhóm', kind: 'members' },
   { n: 'Tọa độ Hoàng Sa', kind: 'info', title: 'NHỔ NEO: TỌA ĐỘ QUẦN ĐẢO HOÀNG SA', img: 'img/bando-danang.jpg', ct: 1, cap: 'Bản đồ hành chính TP. Đà Nẵng và quần đảo Hoàng Sa.', pts: ['<b class="k">Đơn vị hành chính:</b> Trực thuộc TP. Đà Nẵng (cách bán đảo Sơn Trà ~173 hải lý).', '<b class="k">Quy mô:</b> Gồm 37 đảo, đá, bãi cạn, bãi ngầm.', '<b class="k">Vị trí chiến lược:</b> Án ngữ tuyến hàng hải quốc tế huyết mạch trên Biển Đông.'] },
   { n: 'Chặng 1', kind: 'info', title: 'CHẶNG 1: THỜI CHÚA NGUYỄN & TÂY SƠN (THẾ KỶ XVII – XVIII)', img: 'img/phubien.jpg', ct: 0, cap: 'Sách cổ "Phủ biên tạp lục" (Lê Quý Đôn, 1776).', pts: ['<b class="k">Thế kỷ XVII (Chúa Nguyễn):</b> Lập Hải đội Hoàng Sa (và đội Bắc Hải) hằng năm ra khai thác sản vật, đo đạc thủy trình.', '<b class="k">Cuối thế kỷ XVIII (Nhà Tây Sơn):</b> Tiếp tục duy trì, củng cố hoạt động kiểm soát đảo.', '<b class="k">Ý nghĩa:</b> Xác lập chủ quyền liên tục, hòa bình từ rất sớm.'] },
   { n: 'Chặng 2', kind: 'info', title: 'CHẶNG 2: TRIỀU NGUYỄN XÁC LẬP CHỦ QUYỀN (THẾ KỶ XIX)', img: 'img/bando-cu.jpg', ct: 1, cap: 'Bản đồ "Đại Nam nhất thống toàn đồ".', pts: ['<b class="k">Năm 1816 (Vua Gia Long):</b> Lệnh thủy quân ra đảo cắm cờ, chính thức xác lập chủ quyền nhà nước.', '<b class="k">Thời Vua Minh Mạng:</b> Đo đạc, vẽ bản đồ, dựng bia chủ quyền, xây miếu, trồng cây.', '<b class="k">Chứng cứ:</b> Ghi chép rõ trong Châu bản và "Đại Nam nhất thống toàn đồ".'] },
   { n: 'Chặng 3', kind: 'info', title: 'CHẶNG 3: THỜI PHÁP THUỘC & GIAI ĐOẠN 1954 – 1975', img: 'img/bia1938.jpg', ct: 0, cap: 'Bia chủ quyền Hoàng Sa năm 1938.', pts: ['<b class="k">1884 – 1954 (Pháp thuộc):</b> Đại diện Việt Nam dựng bia chủ quyền (1938), xây hải đăng và trạm khí tượng.', '<b class="k">1954 – 1975 (VNCH):</b> Tiếp quản hành chính (thuộc Quảng Nam) và anh dũng chiến đấu bảo vệ đảo (1974).'] },
   { n: 'Chặng 4', kind: 'info', title: 'CHẶNG 4: NHÀ NƯỚC CHXHCN VIỆT NAM (1975 – NAY)', img: 'img/nhatrungbay.jpg', ct: 0, cap: 'Nhà trưng bày Hoàng Sa (Sơn Trà, Đà Nẵng).', pts: ['<b class="k">Hành chính:</b> Lập đơn vị hành chính Hoàng Sa, trực thuộc TP. Đà Nẵng (từ 1997).', '<b class="k">Pháp lý:</b> Kiên trì đấu tranh hòa bình theo Công ước Luật Biển UNCLOS 1982.', '<b class="k">Dấu ấn Đà Nẵng:</b> Xây dựng Nhà trưng bày Hoàng Sa tại quận Sơn Trà lưu giữ chứng cứ.'] },
-  { n: 'Cập bến', kind: 'end' }
+  { n: 'Quần đảo Hoàng Sa', kind: 'end' }
 ];
 const NS = SL.length;
 const LEG = 640, CAMX = (i) => i * LEG - 215 + 0; // tâm đảo i nằm ở x=215 khi neo bến
@@ -139,12 +134,12 @@ const T_SAIL = 6, T1 = 4, PA = 1 / (T1 + (T_SAIL - T1) / 2);
 const prof = (t) => t >= T_SAIL ? 1 : t <= T1 ? PA * t : PA * T1 + PA * (t - T1) - PA * (t - T1) * (t - T1) / (2 * (T_SAIL - T1));
 const speedAt = (t) => t >= T_SAIL ? 0 : t <= T1 ? 1 : 1 - (t - T1) / (T_SAIL - T1);
 function weatherFor(i) { const o = lastOdd(i); const w = o < 0 ? null : WEA[o]; return { storm: w === 'storm' ? 1 : 0, night: w === 'night' ? 1 : 0 }; }
-const els = { cover: $('cover'), members: $('members'), endb: $('endb'), ribbon: $('ribbon') };
+const els = { cover: $('cover'), members: $('members'), endb: $('endb'), ribbon: $('ribbon'), place: $('place') };
 function hidePanels() { Object.values(els).forEach((e) => e.classList.remove('on')); $('mark').classList.remove('on'); $('hint').classList.remove('on'); }
 function showPanel() {
   const k = SL[idx].kind; hidePanels();
-  if (k === 'cover') els.cover.classList.add('on'); else if (k === 'members') els.members.classList.add('on'); else if (k === 'end') { els.endb.classList.add('on'); els.ribbon.classList.add('on'); }
-  else if (k === 'info') { const m = $('mark'); m.classList.add('on'); m.style.left = (MARK.x * 4 - 42) + 'px'; m.style.top = (MARK.y * 4 - 42) + 'px'; $('hint').classList.add('on'); }
+  if (k === 'cover') { els.cover.classList.add('on'); els.place.textContent = 'BÁN ĐẢO SƠN TRÀ & CẢNG TIÊN SA – ĐÀ NẴNG (XUẤT PHÁT)'; els.place.style.left = '560px'; els.place.style.top = '548px'; els.place.classList.add('on'); } else if (k === 'members') els.members.classList.add('on'); else if (k === 'end') { els.endb.classList.add('on'); els.ribbon.classList.add('on'); els.place.textContent = 'QUẦN ĐẢO HOÀNG SA – VIỆT NAM (ĐIỂM ĐẾN)'; els.place.style.left = '24px'; els.place.style.top = '236px'; els.place.classList.add('on'); }
+  else if (k === 'info') { const m = $('mark'); m.classList.add('on'); const M = MK[idx]; m.style.left = ((215 + M.dx) * 4 - 42) + 'px'; m.style.top = (M.y * 4 - 42) + 'px'; $('hint').classList.add('on'); }
 }
 function updateNav() {
   const dock = state === 'docked' && !infoOpen, p = $('bprev'), n = $('bnext');
@@ -178,7 +173,7 @@ addEventListener('keydown', (e) => {
 
 // ================= vẽ cảnh =================
 const COL = { skyD: [hx('#3a9be0'), hx('#bfe9ff')], skyS: [hx('#3b3552'), hx('#7a7094')], skyN: [hx('#0a1740'), hx('#27408a')], seaD: [hx('#5cc0ec'), hx('#12508e')], seaS: [hx('#4a5a7c'), hx('#1c2644')], seaN: [hx('#18346e'), hx('#060e28')] };
-const HOR = 106, SHIPX = 100, SHIPY = 146, MARK = { x: 237, y: 68 };
+const HOR = 106, SHIPY = 146; let SHIPX = 100;
 const stars = Array.from({ length: 70 }, () => ({ x: rr(0, W), y: rr(0, 92), p: rr(0, 6) }));
 const clouds = Array.from({ length: 8 }, (_, i) => ({ x: i * 62 + rr(0, 20), y: rr(8, 56), s: rr(.7, 1.4) }));
 const gulls = Array.from({ length: 6 }, (_, i) => ({ x: i * 70 + rr(0, 30), y: rr(18, 60), p: rr(0, 6), v: rr(5, 11) }));
@@ -188,10 +183,7 @@ let events = [], parts = [], nextDol = 3, nextWhale = 8, flash = 0, bolt = null,
 function mountains(t) {
   const off = cam * .04; const mc = hx('#9fbfdc'), mc2 = hx('#86a9cc'); const hz = mixa(mixa(mc, hx('#7a7094'), wx.storm), hx('#27408a'), wx.night);
   for (let x = 0; x < W; x++) { const u = x + off; const h = 7 + 6 * Math.sin(u * .021) + 4 * Math.sin(u * .047 + 1) + 3 * Math.sin(u * .11); const hh = Math.max(0, Math.sin((u + 90) * .008) * 9 + h - 6); if (hh > 0) R(x, HOR - hh, 1, hh, rgb(hz)); const h2 = 3 + 3 * Math.sin((x + cam * .06) * .05 + 2) + 2 * Math.sin((x + cam * .06) * .13); if (h2 > 1.5) R(x, HOR - h2, 1, h2, rgb(mixa(hz, [20, 40, 70], .25))); }
-  // tàu tuần tra & thuyền buồm nhỏ ở chân trời (đi ngược chiều)
-  const px = ((200 - t * 7 - cam * .05) % 420 + 420) % 420 - 50, py = HOR - 1;
-  R(px, py - 3, 16, 3, '#59646f'); R(px + 3, py - 6, 6, 3, '#7b8692'); R(px + 5, py - 9, 1, 3, '#59646f'); R(px + 12, py - 5, 1, 2, '#59646f');
-  const sx = ((90 + t * 4 - cam * .05) % 400 + 400) % 400 - 40; R(sx, py - 2, 8, 2, '#4a3a30'); for (let i = 0; i < 6; i++) R(sx + 3, py - 3 - i, 1, 1, '#f4f4f4'), R(sx + 4, py - 3 - i, Math.max(1, 4 - (i >> 1)), 1, '#f4f4f4'); R(sx + 3, py - 9, 1, 7, '#4a3a30');
+  vesDraw(0, t);
 }
 function cloudDraw(c, t) {
   const x = (((c.x - cam * .12 - t * 2.2) % 400) + 400) % 400 - 40, y = c.y, s = c.s;
@@ -217,6 +209,8 @@ function frontWaves(t) {
   });
 }
 // ---- đảo ----
+const MK = { 2: { dx: -24, y: 86 }, 3: { dx: 0, y: 62 }, 4: { dx: 14, y: 82 }, 5: { dx: -18, y: 80 }, 6: { dx: 6, y: 68 } };
+let LAMP = {};
 function palm(x, by, h, t, ph) {
   for (let i = 0; i < h; i++) R(x + Math.sin(i * .12 + ph) * 2, by - i, 2, 1, i % 3 ? '#7a5230' : '#5e3e22'); const tx = x + Math.sin(h * .12 + ph) * 2, ty = by - h, sw = Math.sin(t * 1.6 + ph) * 1.5;
   [[-1, 0], [1, 0], [-1, 1], [1, 1], [0, -1]].forEach(([dx, dy], k) => { for (let i = 1; i < 9; i++) { const yy = ty + dy * 1 + (i * i) * .06 * (dy === -1 ? -.2 : 1) - (dy === -1 ? i * .7 : 0), xx = tx + dx * i * 1.1 + sw * i * .12 * dx; R(xx, yy, 2, 1, k % 2 ? '#2f8a3a' : '#3fae48'); } }); R(tx - 1, ty + 1, 2, 2, '#6b4a2a');
@@ -225,25 +219,200 @@ function lighthouse(x, by, t) {
   for (let i = 0; i < 30; i++) { const hw = 5 - i * .07; R(x - hw, by - i - 1, hw * 2, 1, ((i / 5) | 0) % 2 ? '#d63a2a' : '#f4f4f4'); } R(x - 6, by - 31, 12, 2, '#3a3d44'); R(x - 4, by - 38, 8, 7, '#ffe27a'); R(x - 4, by - 38, 8, 1, '#c9a43a'); R(x - 5, by - 40, 10, 2, '#a02a1a'); R(x - 3, by - 42, 6, 2, '#a02a1a'); R(x - 1, by - 44, 2, 2, '#a02a1a');
 }
 function flagAt(x, y, w, h, t) { for (let i = 0; i < w; i++) { const o = Math.sin(t * 5 - i * .45) * 1.3 * (i / w); R(x + i, y + o, 1, h, '#da251d'); } const so = Math.sin(t * 5 - w * .5 * .45) * .65; const cx = x + w / 2, cy = y + h / 2 + so; R(cx - 1, cy - 3, 2, 6, '#ffcd00'); R(cx - 3, cy - 1, 6, 2, '#ffcd00'); R(cx - 2, cy - 2, 4, 4, '#ffcd00'); }
-function island(cx, v, t) {
-  if (cx < -120 || cx > W + 120) return; const by = 130, w = v === 'home' ? 62 : v === 'harbor' ? 60 : 54;
-  if (v === 'harbor') { for (let dy = 0; dy < 26; dy++) { const half = 70 * Math.sqrt(1 - (1 - dy / 26) * (1 - dy / 26)); R(cx + 14 - half, by - 40 + dy, half * 2, 1, dy % 6 < 3 ? '#2f7a34' : '#3d8f3c'); } }
-  for (let dy = 0; dy <= 18; dy++) { const k = dy / 18, half = w * Math.sqrt(1 - (1 - k) * (1 - k)); R(cx - half, by - 18 + dy, half * 2, 1, dy < 3 ? '#4f9e36' : dy < 5 ? '#86bf48' : (dy % 6 < 3 ? '#f0dc9a' : '#e4cc84')); R(cx + half - 4, by - 18 + dy, 4, 1, '#c4a96a'); R(cx - half, by - 18 + dy, 3, 1, '#fff0b8'); }
+function sandBase(cx, by, w, t, sa, sb, hgt) {
+  sa = sa || '#f0dc9a'; sb = sb || '#e4cc84'; hgt = hgt || 18;
+  for (let dy = 0; dy <= hgt; dy++) { const k = dy / hgt, half = w * Math.sqrt(1 - (1 - k) * (1 - k)); R(cx - half, by - hgt + dy, half * 2, 1, dy < 3 ? '#4f9e36' : dy < 5 ? '#86bf48' : (dy % 6 < 3 ? sa : sb)); R(cx + half - 4, by - hgt + dy, 4, 1, '#c4a96a'); R(cx - half, by - hgt + dy, 3, 1, '#fff0b8'); }
   for (let x = -w; x <= w; x += 5) { R(cx + x + Math.sin(t * 2 + x) * 1.2, by + 1, 3, 1, '#fff'); R(cx + x + 2 + Math.cos(t * 1.6 + x) * 1.2, by + 2, 2, 1, '#cfeaff'); }
-  R(cx - w - 22, by - 3, 30, 2, '#7a5230'); for (let i = 0; i < 4; i++) { R(cx - w - 20 + i * 8, by - 3, 1, 2, '#4a3220'); R(cx - w - 21 + i * 8, by - 1, 2, 5, '#4a3220'); } R(cx - w - 22, by - 4, 30, 1, '#a07a48');
-  if (v === 'cay') { palm(cx - 34, by - 14, 22, t, 0); palm(cx - 20, by - 15, 16, t, 1.7); palm(cx + 36, by - 13, 20, t, 3.2); for (let i = 0; i < 6; i++) R(cx - 40 + i * 14, by - 13 + (i % 2) * 3, 3, 2, i % 2 ? '#3f8a38' : '#5ea646'); R(cx + 4, by - 8, 6, 5, '#8a8f98'); R(cx + 5, by - 9, 4, 1, '#a8adb6'); lighthouse(cx + 22, by - 15, t); R(cx - 4, by - 22, 8, 5, '#c58a4a'); R(cx - 6, by - 25, 12, 3, '#8a3a2a'); R(cx - 2, by - 21, 3, 3, '#ffe9a0'); }
-  if (v === 'harbor') { [[-26, 28, 12], [-6, 30, 10], [14, 26, 12], [34, 28, 10]].forEach(([dx, hy, hw], i) => { const x0 = cx + dx - hw / 2, y0 = by - 17; R(x0, y0 - 8, hw, 8, i % 2 ? '#f2e6c4' : '#e8d4a0'); for (let r = 0; r < 4; r++) R(x0 - 2 + r, y0 - 12 + r, hw + 4 - r * 2, 1, '#b3321a'); R(x0 + hw / 2 - 1, y0 - 5, 3, 5, '#5a3a1e'); R(x0 + 2, y0 - 6, 2, 2, '#ffe9a0'); }); R(cx + 48, by - 44, 2, 28, '#d8d8d8'); flagAt(cx + 50, by - 44, 14, 9, t); palm(cx - 44, by - 14, 16, t, 2); R(cx - 52, by - 34, 2, 18, '#e8a020'); R(cx - 52, by - 34, 16, 2, '#e8a020'); R(cx - 38, by - 34, 1, 8, '#555'); }
-  if (v === 'home') { palm(cx - 40, by - 14, 20, t, .5); palm(cx - 26, by - 15, 15, t, 2.2); R(cx + 18, by - 16, 3, 2, '#fff'); R(cx - 6, by - 17, 14, 3, '#cfcfcf'); R(cx - 4, by - 30, 10, 13, '#f4f4f4'); R(cx - 4, by - 30, 2, 13, '#d4d4d4'); R(cx - 5, by - 32, 12, 2, '#9a9a9a'); R(cx - 1, by - 27, 4, 7, '#b3321a'); R(cx + 24, by - 72, 2, 56, '#d8d8d8'); D(cx + 25, by - 74, 2, '#ffcd00'); flagAt(cx + 26, by - 72, 30, 20, t); R(cx - 34, by - 8, 6, 5, '#8a8f98'); R(cx + 36, by - 9, 6, 5, '#7a7f88'); }
-  // hộp "!" của các đảo thông tin: vẽ riêng sau lớp tối
 }
-function markDraw(t) { if (!(state === 'docked' && !infoOpen && SL[idx].kind === 'info')) return; const on = Math.floor(t * 2.4) % 2 === 0, bx = MARK.x - 7, by = MARK.y - 7; R(bx - 1, by - 1, 16, 16, '#5a1608'); R(bx, by, 14, 14, on ? '#ffd23a' : '#fff4a0'); R(bx + 6, by + 2, 2, 7, '#3a0e04'); R(bx + 6, by + 10, 2, 2, '#3a0e04'); R(bx + 5, by + 15, 4, 2, '#5a1608'); R(bx + 6, by + 17, 2, 1, '#5a1608'); }
+function pier(cx, by) { const x0 = cx - 76; R(x0, by - 3, 30, 2, '#7a5230'); for (let i = 0; i < 4; i++) { R(x0 + 2 + i * 8, by - 3, 1, 2, '#4a3220'); R(x0 + 1 + i * 8, by - 1, 2, 5, '#4a3220'); } R(x0, by - 4, 30, 1, '#a07a48'); R(x0 + 1, by - 6, 1, 2, '#3a2a1c'); R(x0 + 26, by - 6, 1, 2, '#3a2a1c'); }
+function bush(x, y, w, c1, c2) { R(x, y - 3, w, 3, c1); R(x + 1, y - 4, w - 2, 1, c1); R(x + 1, y - 3, 2, 1, c2); R(x + w - 3, y - 2, 2, 1, c2); }
+function bang(x, by, h, t) { R(x - 1, by - h, 3, h, '#6b4a2a'); R(x, by - h, 1, h, '#8a6238'); R(x - 3, by - 3, 7, 3, '#6b4a2a'); for (let k = 0; k < 3; k++) { const w = 22 - k * 6, y = by - h - 2 - k * 5, sw = Math.sin(t * 1.3 + x + k) * .6; R(x - w / 2 + sw, y, w, 5, k % 2 ? '#2f7a34' : '#3a8c3a'); R(x - w / 2 + 1 + sw, y, w - 2, 1, '#5cb84a'); R(x - w / 2 + sw, y + 4, w, 1, '#235a28'); } }
+function phiLao(x, by, h, t) { R(x, by - h, 1, h, '#5a4030'); for (let k = 0; k < 4; k++) { const y = by - h + k * 3, w = 3 + k * 2, sw = Math.sin(t * 2 + x + k) * .5; R(x - w / 2 + .5 + sw, y, w, 1, '#2a7a3a'); R(x - w / 2 + .5 + sw, y + 1, w - 2, 1, '#1f6030'); } }
+function sampan(x, y, t) { const b = Math.sin(t * 1.8 + x) * .6; R(x - 9, y - 2 + b, 18, 2, '#5a3a22'); R(x - 11, y - 3 + b, 3, 2, '#5a3a22'); R(x + 8, y - 4 + b, 3, 2, '#5a3a22'); R(x - 9, y - 2 + b, 18, 1, '#b3321a'); for (let i = 0; i < 9; i++) R(x - 4 + i, y - 6 + b + Math.abs(i - 4) * .5, 1, 1, '#c9a24a'); R(x - 4, y - 5 + b, 9, 2, '#8a6a2a'); R(x + 2, y - 8 + b, 1, 6, '#3a2a1c'); }
+function rockCol(x0, x1, c, pk, hh, by, cx, cs) { for (let x = x0; x <= x1; x++) { const u = x - c, h = hh * Math.exp(-(u * u) / pk) + 5; R(cx + x, by - h, 1, h, '#7c7068'); R(cx + x, by - h, 1, 2, '#a89c90'); if ((x & 3) === 0) R(cx + x, by - h * .55, 1, 3, '#5c524a'); if ((x + 2 & 5) === 0) R(cx + x, by - h * .3, 1, 2, '#6a5e56'); } }
+
+// 0: Bán đảo Sơn Trà & Cảng Tiên Sa (xuất phát)
+function isl0(cx, by, t) {
+  for (let x = -92; x <= 118; x++) { const u = x - 46, h = 28 * Math.exp(-(u * u) / (u < 0 ? 1300 : 2400)) + 9 * Math.exp(-((x - 100) * (x - 100)) / 500); if (h < 1) continue; const top = by - 18 - h; R(cx + x, top, 1, h, (x & 1) ? '#2c7332' : '#2f7a34'); R(cx + x, top, 1, 2, '#5cb04a'); if ((x * 7 % 11) < 3) R(cx + x, top + h * .45, 1, 3, '#1f5c28'); if ((x * 5 % 13) < 2) R(cx + x, top + h * .75, 1, 2, '#256a2c'); }
+  sandBase(cx, by, 54, t, '#e8d49a', '#dcc486', 14);
+  // radar trên đỉnh
+  const px = cx + 46, py = by - 18 - 28; R(px - 1, py - 6, 2, 6, '#cfcfcf'); D(px, py - 9, 4, '#f4f4f4'); R(px - 3, py - 9, 3, 2, '#d8d8d8'); R(px, py - 14, 1, 3, '#cfcfcf'); R(px + 1, py - 14, 1, 1, '#d63a2a');
+  // tượng Quan Âm Linh Ứng
+  const sx = cx + 22, sy = by - 18 - (28 * Math.exp(-((22 - 46) * (22 - 46)) / 1300) + 0); R(sx - 3, sy - 2, 7, 2, '#cfcfcf'); R(sx - 2, sy - 4, 5, 2, '#e8e8e8'); R(sx - 1, sy - 14, 3, 10, '#f4f4f4'); R(sx - 2, sy - 11, 5, 6, '#f4f4f4'); R(sx - 1, sy - 17, 3, 3, '#fafafa'); R(sx, sy - 18, 1, 1, '#d8d8d8'); R(sx - 2, sy - 6, 1, 4, '#d8d8d8');
+  // cảng Tiên Sa: cầu tàu bê tông + cẩu + container
+  R(cx - 54, by - 9, 58, 3, '#8a8f98'); R(cx - 54, by - 9, 58, 1, '#b0b5bd');
+  [[-8, 0], [-2, 1], [4, 2]].forEach(([dx, k]) => { const cs = ['#d6531c', '#2a62b8', '#3a9a4a', '#e8b020', '#b3321a']; for (let r = 0; r < 3; r++) R(cx + dx - 6 + r * 0, by - 12 - r * 3, 6, 3, cs[(k + r * 2) % 5]), R(cx + dx - 6, by - 12 - r * 3, 6, 1, 'rgba(255,255,255,.25)'); });
+  [[-40, '#2a62b8'], [-22, '#e8731c']].forEach(([dx, c], i) => { const x = cx + dx, sw = Math.sin(t * .6 + i * 2) * 1.5; R(x, by - 36, 2, 27, c); R(x + 10, by - 36, 2, 27, c); R(x - 2, by - 38, 16, 3, c); R(x - 20, by - 38, 24, 2, c); R(x - 20, by - 38, 24, 1, 'rgba(255,255,255,.3)'); R(x - 16 + sw, by - 36, 1, 8, '#222'); R(x - 18 + sw, by - 28, 5, 2, '#d6531c'); R(x - 1, by - 24, 14, 1, c); R(x + 5, by - 42, 1, 4, '#888'); });
+  // tàu hàng đang cập bến bên phải
+  R(cx + 66, by - 7, 58, 7, '#2e3440'); R(cx + 66, by - 7, 58, 1, '#b3321a'); R(cx + 120, by - 9, 6, 3, '#2e3440'); R(cx + 66, by - 4, 58, 1, '#b3321a');
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) { const cs = ['#e8731c', '#2a62b8', '#3a9a4a', '#e8b020', '#b3321a', '#d8d8d8']; R(cx + 70 + i * 6, by - 10 - r * 3, 5, 3, cs[(i + r * 3) % 6]); }
+  R(cx + 106, by - 17, 12, 10, '#f2f2f2'); R(cx + 107, by - 15, 10, 2, '#7ec8ff'); R(cx + 107, by - 12, 10, 2, '#7ec8ff'); R(cx + 105, by - 19, 14, 2, '#d63a2a'); R(cx + 111, by - 24, 1, 5, '#555'); R(cx + 108, by - 22, 7, 1, '#555');
+  R(cx + 62, by - 12, 2, 5, '#c58a4a');
+  for (let i = 0; i < 3; i++) R(cx + 60 + i * 20 + Math.sin(t * 2 + i) * 1.5, by + 1, 6, 1, '#fff');
+  pier(cx, by);
+}
+// 1: đảo đá có cổng vòm, miếu nhỏ, phi lao
+function isl1(cx, by, t) {
+  sandBase(cx, by, 50, t, '#e9d6a0', '#dcc78e', 10);
+  rockCol(-46, -4, -26, 190, 26, by - 8, cx);
+  rockCol(20, 50, 34, 140, 15, by - 8, cx);
+  for (let x = -6; x <= 22; x++) { const top = by - 8 - (13 + 5 * Math.sin((x + 6) / 28 * Math.PI)); R(cx + x, top - 4, 1, 5, '#7c7068'); R(cx + x, top - 4, 1, 1, '#a89c90'); }
+  const ty = by - 8 - (26 * Math.exp(-((-26 + 26) * (-26 + 26)) / 190) + 5);
+  R(cx - 32, ty - 8, 12, 8, '#f2e6c4'); R(cx - 34, ty - 11, 16, 2, '#b3321a'); R(cx - 32, ty - 13, 12, 2, '#b3321a'); R(cx - 29, ty - 15, 6, 2, '#b3321a'); R(cx - 27, ty - 6, 3, 6, '#5a3a1e'); R(cx - 31, ty - 6, 2, 2, '#ffe9a0'); R(cx - 22, ty - 6, 2, 2, '#ffe9a0'); R(cx - 35, ty - 11, 1, 2, '#b3321a'); R(cx - 17, ty - 11, 1, 2, '#b3321a');
+  phiLao(cx + 30, by - 8 - 14, 15, t); phiLao(cx + 38, by - 8 - 13, 12, t); phiLao(cx - 40, by - 8 - 9, 10, t);
+  bush(cx - 4, by - 10, 8, '#2f7a34', '#4faa3c'); bush(cx + 12, by - 10, 7, '#3a8c3a', '#5cb84a');
+  R(cx + 4, by - 3, 4, 1, '#8a8f98'); pier(cx, by);
+}
+// 2: đảo san hô thấp + cột mốc hải đăng + biển chỉ dẫn
+function isl2(cx, by, t) {
+  g.save(); g.globalAlpha *= .55; for (let dy = -2; dy <= 8; dy++) { const half = 70 * Math.sqrt(Math.max(0, 1 - ((dy - 3) / 6) * ((dy - 3) / 6))); R(cx - half, by + dy, half * 2, 1, (dy + Math.floor(t * 1.5)) % 3 ? '#5fe0d4' : '#9ff4e6'); } g.restore();
+  sandBase(cx, by, 46, t, '#f6ecc0', '#ecdea8', 12);
+  for (let i = 0; i < 7; i++) R(cx - 36 + i * 11, by - 6 + (i % 2) * 2, 4, 2, i % 2 ? '#e87a7a' : '#f4f4f4');
+  bush(cx - 8, by - 12, 9, '#3a8c3a', '#6cc84e'); bush(cx + 8, by - 12, 6, '#2f7a34', '#5cb84a'); bush(cx - 38, by - 10, 6, '#3a8c3a', '#5cb84a');
+  // cột mốc hải đăng (tháp thép)
+  const mx = cx + 30; for (let i = 0; i < 30; i++) { const hw = 4 - i * .1; R(mx - hw, by - 12 - i, 1, 1, '#c63a2a'); R(mx + hw, by - 12 - i, 1, 1, '#c63a2a'); if (i % 5 === 0) R(mx - hw, by - 12 - i, hw * 2 + 1, 1, '#f4f4f4'); if (i % 10 < 5) R(mx - hw + 1, by - 12 - i, 1, 1, '#d8d8d8'); } R(mx - 3, by - 44, 7, 2, '#3a3d44'); R(mx - 2, by - 49, 5, 5, '#ffe27a'); R(mx - 3, by - 51, 7, 2, '#a02a1a'); LAMP[2] = { x: mx + 0.5, y: by - 46, beam: true };
+  // biển chỉ dẫn
+  const sx = cx - 24; R(sx, by - 28, 2, 18, '#6b4a2a'); R(sx - 6, by - 28, 14, 7, '#f4f4f4'); R(sx - 6, by - 28, 14, 1, '#2a62b8'); R(sx - 6, by - 22, 14, 1, '#2a62b8'); R(sx - 4, by - 26, 10, 1, '#2a62b8'); R(sx - 4, by - 24, 7, 1, '#b3321a'); R(sx - 9, by - 20, 5, 3, '#e8b020'); R(sx - 11, by - 19, 2, 1, '#e8b020');
+  // phao tiêu
+  const b = Math.sin(t * 2) * .7; R(cx + 66, by + 2 + b, 5, 3, '#d63a2a'); R(cx + 67, by - 1 + b, 3, 3, '#f4f4f4'); R(cx + 68, by - 5 + b, 1, 4, '#555'); R(cx + 67, by - 6 + b, 3, 1, Math.floor(t * 2) % 2 ? '#ffe27a' : '#d63a2a');
+  pier(cx, by);
+}
+// 3: đảo có miếu mái đỏ + thuyền thúng
+function isl3(cx, by, t) {
+  sandBase(cx, by, 52, t, '#eed89c', '#e2c88a', 18);
+  for (let x = -36; x <= 36; x++) { const h = 17 * Math.cos(x / 36 * 1.4) + 2; if (h < 1) continue; R(cx + x, by - 18 - h, 1, h, (x & 1) ? '#3a8c3a' : '#348636'); R(cx + x, by - 18 - h, 1, 2, '#6cc84e'); }
+  const hy = by - 18 - 19; // đỉnh đồi
+  for (let s = 0; s < 3; s++) R(cx - 10 + s * 0, hy + 1 - s * 0, 20, 1, '#9a948c');
+  R(cx - 9, hy - 10, 18, 10, '#f4e4b8'); R(cx - 9, hy - 10, 1, 10, '#d8c490'); R(cx - 2, hy - 7, 5, 7, '#7a2a1a'); R(cx - 7, hy - 8, 3, 3, '#ffe9a0'); R(cx + 4, hy - 8, 3, 3, '#ffe9a0');
+  R(cx - 12, hy - 13, 24, 3, '#b3321a'); R(cx - 10, hy - 16, 20, 3, '#c63a2a'); R(cx - 7, hy - 19, 14, 3, '#b3321a'); R(cx - 4, hy - 21, 8, 2, '#c63a2a'); R(cx - 1, hy - 23, 2, 2, '#e8b020'); R(cx - 14, hy - 13, 2, 2, '#b3321a'); R(cx + 12, hy - 13, 2, 2, '#b3321a');
+  R(cx - 11, hy - 4, 1, 4, '#b3321a'); R(cx + 10, hy - 4, 1, 4, '#b3321a');
+  const gl = Math.sin(t * 4) > 0 ? '#ffd23a' : '#ff9a2a'; R(cx - 1, hy - 14, 2, 2, gl); LAMP[3] = { x: cx, y: hy - 4, beam: false, glow: 1 };
+  palm(cx - 38, by - 14, 20, t, .8); palm(cx + 36, by - 13, 17, t, 2.4); bush(cx - 22, by - 14, 8, '#2f7a34', '#4faa3c'); bush(cx + 22, by - 14, 8, '#3a8c3a', '#5cb84a');
+  sampan(cx + 74, by + 5, t);
+  R(cx + 20, by - 8, 7, 4, '#8a8f98'); pier(cx, by);
+}
+// 4: đảo cây bàng/phong ba + bia cờ + đèn đá
+function isl4(cx, by, t) {
+  sandBase(cx, by, 54, t, '#f0dc9a', '#e4cc84', 16);
+  bang(cx - 34, by - 14, 20, t); bang(cx - 14, by - 15, 14, t + 1); bang(cx + 40, by - 13, 17, t + 2);
+  for (let i = 0; i < 5; i++) R(cx - 44 + i * 4, by - 11, 2, 2, '#e8c0d8');
+  const sx = cx + 12; R(sx - 5, by - 18, 12, 2, '#8a8f98'); R(sx - 4, by - 20, 10, 2, '#a8adb6'); R(sx - 3, by - 34, 8, 14, '#c8c2b0'); R(sx - 3, by - 34, 1, 14, '#e0dac8'); R(sx - 3, by - 36, 8, 2, '#a8a290'); for (let i = 0; i < 4; i++) R(sx - 2, by - 31 + i * 3, 6, 1, '#6a6458');
+  R(sx + 8, by - 50, 1, 32, '#d8d8d8'); flagAt(sx + 9, by - 50, 20, 13, t); D(sx + 8, by - 51, 1, '#ffcd00');
+  // đèn đá nhỏ
+  const lx = cx + 56; R(lx - 3, by - 16, 7, 3, '#8a8f98'); R(lx - 2, by - 26, 5, 10, '#d8d2c0'); R(lx - 3, by - 28, 7, 2, '#8a8f98'); R(lx - 2, by - 33, 5, 5, '#ffe27a'); R(lx - 3, by - 35, 7, 2, '#a02a1a'); LAMP[4] = { x: lx + .5, y: by - 30, beam: true };
+  pier(cx, by);
+}
+// 5: bia chủ quyền 1938 + hải đăng + trạm khí tượng
+function isl5(cx, by, t) {
+  sandBase(cx, by, 54, t, '#f2e2a8', '#e6d28e', 16);
+  const sx = cx - 20; R(sx - 6, by - 18, 13, 3, '#8a8f98'); R(sx - 5, by - 21, 11, 3, '#a8adb6'); R(sx - 4, by - 39, 9, 18, '#f6f4ec'); R(sx - 4, by - 39, 1, 18, '#d8d4c4'); R(sx - 5, by - 41, 11, 2, '#e0dccb'); R(sx - 3, by - 43, 7, 2, '#f6f4ec'); for (let i = 0; i < 5; i++) R(sx - 2, by - 36 + i * 3, 5, 1, '#8a2a1a'); R(sx - 1, by - 37, 3, 1, '#b3321a');
+  lighthouse(cx + 32, by - 15, t); LAMP[5] = { x: cx + 32, y: by - 15 - 34, beam: true };
+  // trạm khí tượng
+  const wx0 = cx + 2; R(wx0 - 1, by - 20, 2, 7, '#5a3a22'); R(wx0 + 9, by - 20, 2, 7, '#5a3a22'); R(wx0 - 2, by - 28, 15, 8, '#f4f4f4'); for (let i = 0; i < 4; i++) R(wx0 - 1, by - 27 + i * 2, 13, 1, '#c8d0d8'); R(wx0 - 3, by - 30, 17, 2, '#8a8f98'); R(wx0 + 5, by - 38, 1, 8, '#777'); const an = t * 6; R(wx0 + 5 + Math.cos(an) * 4, by - 38 + Math.sin(an) * 1, 2, 1, '#e8b020'); R(wx0 + 5 - Math.cos(an) * 4, by - 38 - Math.sin(an) * 1, 2, 1, '#e8b020'); R(wx0 + 14, by - 22, 3, 5, '#cfeaff'); R(wx0 + 14, by - 22, 3, 1, '#fff');
+  palm(cx - 44, by - 13, 16, t, 1.2); bush(cx + 18, by - 14, 6, '#2f7a34', '#4faa3c');
+  pier(cx, by);
+}
+// 6: đảo hành chính: nhà, cờ lớn, tháp đèn, cầu tàu + thuyền cá
+function isl6(cx, by, t) {
+  sandBase(cx, by, 56, t, '#f0dc9a', '#e4cc84', 16);
+  const bx = cx - 8; R(bx, by - 28, 28, 12, '#f2d98a'); R(bx, by - 28, 28, 1, '#fff0b8'); R(bx, by - 17, 28, 1, '#c8a850'); for (let i = 0; i < 4; i++) { R(bx + 3 + i * 6, by - 25, 3, 3, '#7ec8ff'); R(bx + 3 + i * 6, by - 20, 3, 3, '#7ec8ff'); } R(bx + 12, by - 22, 4, 6, '#7a2a1a'); R(bx - 2, by - 31, 32, 3, '#b3321a'); R(bx + 2, by - 34, 24, 3, '#c63a2a'); R(bx + 8, by - 36, 12, 2, '#b3321a'); R(bx + 12, by - 40, 4, 4, '#f4f4f4'); R(bx + 13, by - 39, 2, 2, '#da251d');
+  R(cx - 30, by - 56, 2, 38, '#d8d8d8'); flagAt(cx - 28, by - 56, 24, 16, t); D(cx - 29, by - 57, 1, '#ffcd00');
+  const lx = cx + 44; R(lx - 3, by - 16, 7, 3, '#8a8f98'); for (let i = 0; i < 20; i++) R(lx - 2 + (i * .05) | 0, by - 17 - i, 5 - (i > 14 ? 1 : 0), 1, (i / 4 | 0) % 2 ? '#d63a2a' : '#f4f4f4'); R(lx - 4, by - 37, 9, 2, '#3a3d44'); R(lx - 3, by - 42, 7, 5, '#ffe27a'); R(lx - 4, by - 44, 9, 2, '#a02a1a'); LAMP[6] = { x: lx + .5, y: by - 40, beam: true };
+  palm(cx - 44, by - 13, 17, t, 2.6); bush(cx + 28, by - 14, 7, '#3a8c3a', '#5cb84a');
+  vessel('fish', cx + 78, by + 3, -1, t, 1);
+  pier(cx, by);
+  vessel('fish', cx - 54, by + 6, 1, t, 1);
+}
+// 7: Quần đảo Hoàng Sa (điểm đến) – vùng đất lớn lấp đầy khung hình
+function isl7(cx, by, t) {
+  g.save(); g.globalAlpha *= .5; for (let dy = -2; dy <= 10; dy++) { const half = 200 * Math.sqrt(Math.max(0, 1 - ((dy - 4) / 7) * ((dy - 4) / 7))); R(cx - 56, by + dy, half * 2 - 60, 1, (dy + Math.floor(t * 1.5)) % 3 ? '#5fe0d4' : '#9ff4e6'); } g.restore();
+  for (let i = 0; i < 24; i++) { const x = cx - 50 + i * 9 + Math.sin(t * 1.4 + i) * 1.2; R(x, by + 3 + (i % 3), 3, 1, '#fff'); }
+  // dải đồi cây xanh phía sau
+  for (let x = -50; x <= 150; x++) { const h = 22 * Math.exp(-((x - 40) * (x - 40)) / 2600) + 9 * Math.exp(-((x - 120) * (x - 120)) / 500) + 6 * Math.exp(-((x + 30) * (x + 30)) / 300); if (h < 1) continue; const top = by - 22 - h; R(cx + x, top, 1, h, (x & 1) ? '#2c7332' : '#2f7a34'); R(cx + x, top, 1, 2, '#5cb04a'); if ((x * 7 % 11) < 3) R(cx + x, top + h * .5, 1, 3, '#1f5c28'); }
+  // đảo nhỏ xa mờ trên mặt biển
+  [[-20, 5, 14]].forEach(([dx, h, w]) => { g.save(); g.globalAlpha *= .6; for (let dy = 0; dy <= h; dy++) { const k = dy / h, half = w * Math.sqrt(1 - (1 - k) * (1 - k)); R(cx + dx - half, by - 14 - h + dy, half * 2, 1, dy < 2 ? '#4f9e36' : '#e8d49a'); } g.restore(); });
+  const m = cx + 40; sandBase(m, by, 100, t, '#f0dc9a', '#e4cc84', 22);
+  bang(m - 66, by - 16, 22, t); bang(m - 46, by - 18, 17, t + 1.3); palm(m + 78, by - 16, 22, t, .7); palm(m + 66, by - 17, 15, t, 2); palm(m - 84, by - 12, 14, t, 1.1);
+  for (let i = 0; i < 11; i++) R(m - 90 + i * 16, by - 14 + (i % 2) * 4, 4, 2, i % 2 ? '#3f8a38' : '#5ea646');
+  lighthouse(m - 24, by - 20, t); LAMP[7] = { x: m - 24, y: by - 20 - 34, beam: true };
+  const sx = m + 2; R(sx - 5, by - 24, 15, 3, '#8a8f98'); R(sx - 4, by - 27, 13, 3, '#a8adb6'); R(sx - 3, by - 42, 11, 15, '#f6f4ec'); R(sx - 3, by - 42, 1, 15, '#d8d4c4'); R(sx - 1, by - 40, 7, 8, '#da251d'); R(sx + 2, by - 38, 1, 4, '#ffcd00'); R(sx + 1, by - 37, 3, 1, '#ffcd00'); R(sx + 1, by - 35, 1, 1, '#ffcd00'); R(sx + 3, by - 35, 1, 1, '#ffcd00'); R(sx - 4, by - 44, 13, 2, '#e0dccb');
+  R(m + 26, by - 84, 2, 64, '#d8d8d8'); D(m + 27, by - 85, 2, '#ffcd00'); flagAt(m + 28, by - 84, 34, 22, t);
+  [[0, 10], [14, 11], [28, 10]].forEach(([dx, w], i) => { const x0 = m + 38 + dx + i * 4; R(x0, by - 26, w, 8, i % 2 ? '#f2e6c4' : '#e8f0f4'); R(x0 - 1, by - 30, w + 2, 4, '#b3321a'); R(x0 + 3, by - 24, 3, 3, '#7ec8ff'); });
+  for (let k = 0; k < 5; k++) { const bx = m + Math.sin(t * .35 + k * 1.7) * 90, byy = by - 70 + Math.cos(t * .5 + k * 2.1) * 12 - k * 3, up = Math.sin(t * 8 + k) > 0; R(bx, byy, 2, 1, '#fafafa'); R(bx - 2, byy + (up ? -1 : 1), 2, 1, '#fafafa'); R(bx + 2, byy + (up ? -1 : 1), 2, 1, '#fafafa'); }
+  vessel('fish', m + 112, by + 6, -1, t, 1);
+  pier(cx, by);
+}
+const ISL = [isl0, isl1, isl2, isl3, isl4, isl5, isl6, isl7];
+function island(j, cx, t) {
+  if (cx < -240 || cx > W + 280) return; const by = 130; g.save(); if (j === 7) g.globalAlpha = clamp(1 - (cx - 215) / 480, .2, 1); ISL[j](cx, by, t); g.restore();
+}
+function markDraw(t) { if (!(state === 'docked' && !infoOpen && SL[idx].kind === 'info')) return; const M = MK[idx]; if (!M) return; const on = Math.floor(t * 2.4) % 2 === 0, bx = 215 + M.dx - 7, by = M.y - 7; R(bx - 1, by - 1, 16, 16, '#5a1608'); R(bx, by, 14, 14, on ? '#ffd23a' : '#fff4a0'); R(bx + 6, by + 2, 2, 7, '#3a0e04'); R(bx + 6, by + 10, 2, 2, '#3a0e04'); R(bx + 5, by + 15, 4, 2, '#5a1608'); R(bx + 6, by + 17, 2, 1, '#5a1608'); }
+
+// ---- tàu & thuyền ----
+function ln(x0, y0, x1, y1, c) { const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)); for (let i = 0; i <= n; i++) R(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, 1, 1, c); }
+function crew(x, y, k, t, wave, c) { R(x, y - 8, 2, 2, '#e0a878'); R(x - 1, y - 9, 4, 1, '#f4f4f4'); R(x, y - 6, 2, 4, c); R(x, y - 2, 2, 2, '#333'); if (wave) { R(x + 2, y - 8 - (Math.sin(t * 7 + k) > 0 ? 2 : 0), 1, 3, '#e0a878'); } else R(x - 1, y - 5, 1, 2, '#e0a878'); }
 function shipDraw(t, bob, rot) {
   g.save(); g.translate(Math.round(SHIPX), Math.round(SHIPY + bob)); g.rotate(rot); g.scale(flip, 1);
-  R(-34, -9, 4, 9, '#17407f'); R(-30, -10, 60, 10, '#1f4e9c'); R(-30, -7, 60, 2, '#d63a2a'); R(30, -12, 4, 12, '#1f4e9c'); R(34, -14, 3, 10, '#1f4e9c'); R(30, -12, 4, 2, '#d63a2a'); R(34, -14, 3, 2, '#d63a2a'); R(-30, -2, 60, 3, '#10265a'); R(-34, -9, 4, 2, '#d63a2a');
-  R(-14, -26, 26, 16, '#f2f2f2'); R(-14, -26, 26, 2, '#d8d8d8'); R(-10, -22, 5, 5, '#7ec8ff'); R(-2, -22, 5, 5, '#7ec8ff'); R(6, -22, 4, 5, '#7ec8ff'); R(-16, -28, 30, 3, '#d63a2a'); R(-8, -34, 14, 6, '#f2f2f2'); R(-6, -32, 10, 3, '#7ec8ff'); R(-8, -36, 14, 2, '#d63a2a'); R(-24, -16, 8, 6, '#c58a4a'); R(-24, -17, 8, 1, '#8a5a2a'); R(-8, -42, 4, 6, '#555'); R(-8, -43, 4, 1, '#222');
-  R(18, -46, 2, 36, '#4a3a2a'); R(17, -47, 4, 2, '#d8d8d8'); for (let i = 0; i < 18; i++) { const o = Math.sin(t * 6 - i * .5) * 1.2 * (i / 18); R(20 + i, -46 + o, 1, 11, '#da251d'); } const so = Math.sin(t * 6 - 9 * .5) * .6; R(28, -42 + so, 2, 5, '#ffcd00'); R(26, -40 + so, 6, 1, '#ffcd00'); R(27, -41 + so, 4, 3, '#ffcd00');
-  R(-4, -4, 2, 2, '#7ec8ff'); R(4, -4, 2, 2, '#7ec8ff'); R(12, -4, 2, 2, '#7ec8ff');
+  // thân tàu
+  R(-34, -9, 4, 9, '#17407f'); R(-30, -11, 60, 11, '#1f4e9c'); R(30, -12, 4, 12, '#1f4e9c'); R(34, -14, 3, 10, '#1f4e9c'); R(-30, -2, 60, 3, '#10265a');
+  R(-30, -7, 60, 2, '#d63a2a'); R(-34, -9, 4, 2, '#d63a2a'); R(30, -12, 4, 2, '#d63a2a'); R(34, -14, 3, 2, '#d63a2a'); R(-30, -11, 64, 1, '#e9d6a0'); R(-30, -4, 60, 1, '#f4f4f4');
+  for (let x = -26; x < 30; x += 7) R(x, -10, 1, 3, '#17407f'); R(-28, -9, 11, 2, '#f4f4f4'); R(-27, -9, 2, 1, '#1f4e9c'); R(-23, -9, 3, 1, '#1f4e9c');
+  for (let x = -22; x <= 18; x += 12) { R(x, -8, 3, 3, '#1a1a1a'); R(x, -8, 3, 1, '#4a4a4a'); }
+  R(27, -9, 3, 5, '#333'); R(26, -5, 5, 1, '#333'); R(25, -4, 2, 1, '#333'); R(30, -4, 2, 1, '#333');
+  for (let i = 0; i < 6; i++) R(-24 + i * 10, -4, 2, 2, '#7ec8ff');
+  R(-34, -11, 2, 2, '#e53935'); R(36, -14, 1, 1, '#43a047');
+  // lan can + hàng hóa
+  R(-30, -15, 56, 1, '#d8d8d8'); for (let x = -30; x <= 24; x += 6) R(x, -14, 1, 3, '#d8d8d8');
+  R(-30, -19, 9, 8, '#c58a4a'); R(-30, -19, 9, 1, '#8a5a2a'); R(-26, -19, 1, 8, '#8a5a2a'); R(-20, -17, 6, 6, '#a8642a'); R(-20, -17, 6, 1, '#7a4a1a'); R(-30, -21, 5, 2, '#8a5a2a');
+  // thân tàu 2 tầng
+  R(-12, -26, 26, 15, '#f2f2f2'); R(-12, -26, 26, 2, '#d8d8d8'); R(-12, -12, 26, 1, '#c8c8c8');
+  for (let i = 0; i < 4; i++) { R(-10 + i * 6, -23, 4, 5, '#3a5a8a'); R(-9 + i * 6, -22, 2, 3, '#7ec8ff'); } R(11, -22, 3, 11, '#5a3a1e'); R(-13, -28, 28, 2, '#d63a2a');
+  R(-9, -36, 18, 9, '#f2f2f2'); R(-9, -36, 18, 1, '#d8d8d8'); for (let i = 0; i < 3; i++) { R(-8 + i * 6, -34, 5, 4, '#3a5a8a'); R(-7 + i * 6, -33, 3, 2, '#7ec8ff'); } R(-11, -38, 22, 2, '#d63a2a');
+  R(-6, -45, 4, 7, '#555'); R(-6, -46, 4, 1, '#222'); R(-6, -41, 4, 1, '#d63a2a');
+  R(-3, -41, 1, 1, '#777');
+  R(4, -41, 1, 3, '#bbb'); const rw = Math.abs(Math.cos(t * 3)) * 6 + 1; R(5.5 - rw / 2, -42, rw, 1, '#9aa'); R(6, -43, 1, 1, '#d63a2a');
+  R(-9, -48, 1, 12, '#bbb'); R(-11, -46, 5, 1, '#bbb'); R(8, -39, 3, 2, '#ffe27a');
+  // phao cứu sinh
+  R(-12, -21, 4, 4, '#e8631c'); R(-11, -20, 2, 2, '#f2f2f2'); R(12, -20, 3, 3, '#e8631c'); R(13, -19, 1, 1, '#f2f2f2');
+  // cột cờ + dây
+  R(18, -46, 2, 36, '#4a3a2a'); R(17, -47, 4, 2, '#d8d8d8'); R(15, -39, 9, 1, '#4a3a2a');
+  ln(19, -46, 34, -14, '#6a6258'); ln(19, -46, -9, -37, '#6a6258'); ln(19, -41, 34, -14, '#7a7268'); ln(19, -46, -28, -22, '#6a6258');
+  [['#e8b020', 24, -34], ['#2a62b8', 28, -26], ['#da251d', 31, -19]].forEach(([c, x, y], i) => { const sw = Math.sin(t * 6 + i) * .6; R(x, y + sw, 2, 2, c); });
+  for (let i = 0; i < 18; i++) { const o = Math.sin(t * 6 - i * .5) * 1.2 * (i / 18); R(20 + i, -46 + o, 1, 11, '#da251d'); } const so = Math.sin(t * 6 - 9 * .5) * .6; R(28, -42 + so, 2, 5, '#ffcd00'); R(26, -40 + so, 6, 1, '#ffcd00'); R(27, -41 + so, 4, 3, '#ffcd00');
+  // thủy thủ
+  crew(-22, -11, 0, t, 0, '#2a62b8'); crew(24, -11, 1, t, 1, '#d63a2a'); crew(4, -12, 2, t, 0, '#f2f2f2');
+  if (sp > .1) for (let i = 0; i < 6; i++) R(33 + i * 1.6 + (t * 23 % 3), -3 + Math.sin(t * 25 + i * 2) * 2.5, 1, 1, '#fff');
   g.restore();
+}
+function vessel(type, x, y, d, t, big, a) {
+  g.save(); if (a != null) g.globalAlpha *= a; g.translate(Math.round(x), Math.round(y)); g.scale(d, 1); const b = big ? Math.sin(t * 1.6 + x * .05) * .6 : 0; g.translate(0, Math.round(b));
+  if (type === 'cargo') {
+    if (!big) { R(-9, -3, 18, 3, '#3a3f48'); R(-9, -3, 18, 1, '#b3321a'); R(-6, -5, 3, 2, '#e8731c'); R(-3, -5, 3, 2, '#2a62b8'); R(0, -5, 3, 2, '#3a9a4a'); R(5, -8, 4, 5, '#f2f2f2'); R(6, -7, 2, 1, '#7ec8ff'); }
+    else { R(-22, -6, 44, 6, '#2e3440'); R(-22, -6, 44, 1, '#b3321a'); R(-22, -3, 44, 1, '#b3321a'); R(-24, -8, 3, 4, '#2e3440'); R(20, -8, 4, 5, '#2e3440'); const cs = ['#e8731c', '#2a62b8', '#3a9a4a', '#e8b020', '#b3321a', '#d8d8d8']; for (let r = 0; r < 3; r++) for (let i = 0; i < 5; i++) { R(-20 + i * 6, -9 - r * 3, 5, 3, cs[(i + r * 2) % 6]); R(-20 + i * 6, -9 - r * 3, 5, 1, 'rgba(255,255,255,.22)'); } R(10, -16, 10, 10, '#f2f2f2'); R(11, -14, 8, 2, '#7ec8ff'); R(11, -11, 8, 2, '#7ec8ff'); R(9, -18, 12, 2, '#d63a2a'); R(14, -23, 1, 5, '#555'); R(12, -21, 5, 1, '#555'); R(-22, -9, 1, 3, '#555'); R(-23, -12, 3, 1, '#da251d'); }
+  } else if (type === 'patrol') {
+    if (!big) { R(-8, -2, 16, 2, '#59646f'); R(-4, -4, 8, 2, '#7b8692'); R(-2, -7, 1, 3, '#59646f'); R(5, -3, 3, 1, '#59646f'); }
+    else { R(-17, -6, 34, 6, '#59646f'); R(-17, -6, 34, 1, '#7b8692'); R(17, -5, 4, 3, '#59646f'); R(-17, -2, 34, 1, '#3a4450'); R(-8, -11, 18, 5, '#7b8692'); R(-6, -10, 3, 2, '#7ec8ff'); R(-1, -10, 3, 2, '#7ec8ff'); R(4, -10, 3, 2, '#7ec8ff'); R(-3, -15, 8, 4, '#9aa5b0'); R(0, -20, 1, 5, '#3a4450'); const rw = Math.abs(Math.cos(t * 3)) * 4 + 1; R(.5 - rw / 2, -21, rw, 1, '#cfd6dc'); R(10, -9, 5, 3, '#4a5560'); R(14, -9, 6, 1, '#3a4450'); R(-14, -9, 6, 3, '#4a5560'); R(-12, -4, 6, 1, '#f4f4f4'); R(-6, -15, 1, 9, '#3a4450'); R(-5, -15, 5, 3, '#da251d'); R(-4, -14, 1, 1, '#ffcd00'); }
+  } else if (type === 'fish') {
+    if (!big) { R(-5, -2, 10, 2, '#2f6f9f'); R(-1, -5, 3, 3, '#f2f2f2'); R(3, -8, 1, 6, '#4a3a30'); R(-6, -3, 2, 1, '#2f6f9f'); }
+    else { R(-12, -4, 24, 4, '#2f6f9f'); R(-12, -4, 24, 1, '#d63a2a'); R(-14, -6, 3, 3, '#2f6f9f'); R(12, -7, 3, 4, '#2f6f9f'); R(-12, -1, 24, 1, '#1a3a5a'); for (let x = -10; x < 12; x += 5) R(x, -3, 1, 2, '#1f5580'); R(-4, -10, 9, 6, '#f2f2f2'); R(-3, -9, 3, 3, '#7ec8ff'); R(1, -9, 3, 3, '#3a5a8a'); R(-5, -11, 11, 1, '#d63a2a'); R(8, -17, 1, 13, '#4a3a30'); R(9, -17, 5, 2, '#da251d'); ln(8, -16, -10, -6, '#7a7268'); ln(8, -14, 13, -6, '#7a7268'); R(-10, -8, 4, 4, '#e8b020'); R(-9, -7, 2, 2, '#f4f4f4'); R(-9, -12, 3, 2, '#e0a878'); R(-10, -13, 5, 1, '#f4f4f4'); R(-9, -10, 3, 2, '#2a62b8'); R(11, -11, 2, 2, '#ffe27a'); const fl = Math.sin(t * 5 + x) > 0; R(-13, -12, 1, 6, '#6a6258'); R(-15, -9, 2, 2, fl ? '#e8731c' : '#e8b020'); }
+  } else {
+    if (!big) { R(-6, -2, 12, 2, '#5a3a22'); R(0, -10, 1, 8, '#4a3a30'); for (let i = 0; i < 7; i++) R(-3, -9 + i, 3 + (i >> 1), 1, '#e8d8b0'); }
+    else { R(-13, -4, 26, 4, '#5a3a22'); R(-15, -7, 4, 4, '#5a3a22'); R(11, -6, 4, 3, '#5a3a22'); R(-13, -2, 26, 1, '#3a2412'); for (let x = -11; x < 12; x += 5) R(x, -4, 1, 3, '#3a2412'); [[-6, 15], [3, 17]].forEach(([mx, h], k) => { R(mx, -4 - h, 1, h, '#4a3a30'); for (let i = 0; i < h - 3; i++) { const w = 7 - (i > h * .55 ? (i - h * .55) * .6 : 0); R(mx + 1, -5 - i, w, 1, k ? '#a8452a' : '#c9a050'); if (i % 3 === 0) R(mx + 1, -5 - i, w, 1, 'rgba(60,30,10,.45)'); } }); R(-2, -9, 4, 5, '#7a5230'); R(-1, -8, 2, 2, '#ffe27a'); }
+  }
+  g.restore();
+}
+// ---- thuyền nền: xuất hiện / biến mất dần ----
+const VTYPES = ['cargo', 'patrol', 'fish', 'junk']; let ves = [], vesT = 0;
+function spawnVes(big, pre) {
+  const type = VTYPES[(rnd() * 4) | 0], f = big ? .7 : .05, d = rnd() < .5 ? 1 : -1, life = rr(12, 22), sx = rr(8, W + (state === 'sailing' && big ? 160 : -8));
+  ves.push({ type, big, f, d, life, age: pre ? rr(0, life * .8) : 0, v: d * rr(1, 2.4) * (big ? 1.4 : .7), wx: sx + cam * f, y: big ? rr(113, 128) : HOR + rr(-1, 5), ph: rr(0, 6) });
+}
+function updateVessels(dt) {
+  ves.forEach((v) => { v.age += dt; }); ves = ves.filter((v) => v.age < v.life); vesT -= dt;
+  if (vesT <= 0) { vesT = rr(.4, 1.1); const nb = ves.filter((v) => v.big).length, nh = ves.length - nb; if (nh < 8) spawnVes(0); else if (nb < 4) spawnVes(1); }
+}
+function vesDraw(big, t) {
+  ves.forEach((v) => { if (!!v.big !== !!big) return; const x = v.wx + v.v * v.age - cam * v.f; v.sx = x; if (x < -40 || x > W + 40) return; const a = clamp(Math.min(v.age / 2.6, (v.life - v.age) / 2.6), 0, 1); v.a = a; vessel(v.type, x, v.y, v.d, t, v.big, a); });
 }
 function updateEvents(dt, t) {
   nextDol -= dt; nextWhale -= dt;
@@ -266,6 +435,7 @@ function wakeAndSmoke(dt) {
   parts.forEach((p) => { p.a += dt; if (p.k === 'smoke') p.y -= dt * 10; }); parts = parts.filter((p) => p.a < p.l);
 }
 function partsDraw() { parts.forEach((p) => { const x = p.wx - cam, k = p.a / p.l; if (p.k === 'foam') { R(x, p.y, 3 - k * 2, 1, 'rgba(255,255,255,' + (.85 - k) + ')'); } else { const r = 1.5 + k * 3; g.fillStyle = 'rgba(' + (wx.night > .5 ? '120,130,160' : '230,230,235') + ',' + (.6 - k * .6) + ')'; g.fillRect(Math.round(x - r), Math.round(p.y - r), Math.round(r * 2), Math.round(r * 2)); } }); }
+for (let i = 0; i < 8; i++) spawnVes(0, 1); for (let i = 0; i < 3; i++) spawnVes(1, 1);
 let last = performance.now(), T0 = last;
 function frame(now) {
   requestAnimationFrame(frame); const dt = Math.min(.05, (now - last) / 1000); last = now; const t = (now - T0) / 1000;
@@ -274,7 +444,8 @@ function frame(now) {
   flip += (flipT - flip) * Math.min(1, dt * (sail ? 40 : 9)); if (Math.abs(flip - flipT) < .02) flip = flipT;
   ['storm', 'night'].forEach((k) => { wx[k] += (wTarget[k] - wx[k]) * Math.min(1, dt * .9); });
   if (rainG) { rainG.gain.value = wx.storm * .09; if (seaG) seaG.gain.value = .07 + wx.storm * .06; }
-  updateEvents(dt, t); wakeAndSmoke(dt);
+  if (sail) { const pp = prof(clamp((now - sail.t0) / 1000, 0, T_SAIL)); SHIPX = 100 + sail.dir * 34 * Math.sin(Math.PI * pp); } else SHIPX = 100;
+  updateEvents(dt, t); updateVessels(dt); wakeAndSmoke(dt);
   // sét
   if (wx.storm > .5) { nextBolt -= dt; if (nextBolt <= 0) { nextBolt = rr(3, 7); flash = 1; bolt = { x: rr(60, 260), t: .22, seg: Array.from({ length: 9 }, () => rr(-7, 7)) }; sThunder(.25 + Math.random() * .4); } } flash = Math.max(0, flash - dt * 3.2); if (bolt) { bolt.t -= dt; if (bolt.t <= 0) bolt = null; }
   // ===== vẽ =====
@@ -283,9 +454,9 @@ function frame(now) {
   if (wx.night > .05) { stars.forEach((s) => { g.globalAlpha = wx.night * (.4 + .6 * Math.abs(Math.sin(t * 1.5 + s.p))); R(s.x, s.y, 1, 1, '#fff6d8'); if (s.p > 5) R(s.x - 1, s.y, 3, 1, '#fff6d8'); }); g.globalAlpha = 1; D(262, 26, 14, 'rgba(180,200,255,.1)'); D(262, 26, 10, 'rgba(180,200,255,.18)'); g.globalAlpha = wx.night; D(262, 26, 7, '#f4f1d8'); D(260, 24, 6, '#fffbe8'); R(263, 24, 3, 2, '#d8d4b0'); R(260, 28, 2, 2, '#d8d4b0'); g.globalAlpha = 1; }
   if (wx.night < .95 && wx.storm < .95) { g.globalAlpha = (1 - wx.night) * (1 - wx.storm); D(56, 30, 20, '#fff6c0'); g.globalAlpha *= .4; D(56, 30, 14, '#fff6c0'); g.globalAlpha = (1 - wx.night) * (1 - wx.storm); D(56, 30, 8, '#fffbe0'); g.globalAlpha = 1; }
   mountains(t); clouds.forEach((c) => cloudDraw(c, t)); if (wx.storm < .7) { g.globalAlpha = 1 - wx.storm; gulls.forEach((b) => gullDraw(b, t)); g.globalAlpha = 1; }
-  seaDraw(t);
+  seaDraw(t); vesDraw(1, t);
   // đảo: vẽ đảo hiện tại ± 1
-  for (let j = Math.max(0, idx - 1); j <= Math.min(NS - 1, idx + 1); j++) { const cx = 215 + (j * LEG - 215 - cam) + 0 * 1; island(cx, j <= 1 ? 'harbor' : j === NS - 1 ? 'home' : 'cay', t); }
+  LAMP = {}; for (let j = Math.max(0, idx - 1); j <= Math.min(NS - 1, idx + 1); j++) { const cx = 215 + (j * LEG - 215 - cam); island(j, cx, t); }
   eventsDraw(t); partsDraw();
   const bob = Math.sin(t * 2.1) * (.8 + sp * 1.2 + wx.storm * 1.8), rot = Math.sin(t * 1.7) * (.012 + sp * .01 + wx.storm * .087);
   shipDraw(t, bob, rot);
@@ -300,8 +471,11 @@ function frame(now) {
     g.globalCompositeOperation = 'lighter';
     const bx = SHIPX + flip * 36, by2 = SHIPY - 16 + bob; const gr = g.createLinearGradient(bx, 0, bx + flip * 96, 0); gr.addColorStop(0, 'rgba(255,240,170,' + (.62 * wx.night) + ')'); gr.addColorStop(1, 'rgba(255,240,170,0)'); g.fillStyle = gr; g.beginPath(); g.moveTo(bx, by2); g.lineTo(bx + flip * 96, by2 + 8); g.lineTo(bx + flip * 96, by2 + 36); g.closePath(); g.fill();
     D(bx, by2, 3, 'rgba(255,245,200,' + wx.night + ')');
-    for (let j = Math.max(0, idx - 1); j <= Math.min(NS - 1, idx + 1); j++) { const cx = 215 + (j * LEG - 215 - cam); if (cx < -100 || cx > W + 100) continue; if (j >= 2 && j <= NS - 2 || j === NS - 1) { const lx = cx + 22, ly = 130 - 15 - 34; if (j >= 2 && j <= 6) { D(lx, ly, 6, 'rgba(255,220,90,' + (.25 * wx.night) + ')'); const a = Math.PI + Math.sin(t * 1.0) * .45; for (const off of [0, Math.PI]) { const aa = a + off, L = 300, w = .075, gg = g.createLinearGradient(lx, ly, lx + Math.cos(aa) * L, ly + Math.sin(aa) * L); gg.addColorStop(0, 'rgba(255,215,90,' + (.8 * wx.night) + ')'); gg.addColorStop(1, 'rgba(255,215,90,0)'); g.fillStyle = gg; g.beginPath(); g.moveTo(lx, ly); g.lineTo(lx + Math.cos(aa - w) * L, ly + Math.sin(aa - w) * L); g.lineTo(lx + Math.cos(aa + w) * L, ly + Math.sin(aa + w) * L); g.closePath(); g.fill(); } } }
-      if (j <= 1) [[-26, 28], [-6, 30], [14, 26], [34, 28]].forEach(([dx]) => { D(cx + dx, 130 - 20, 3, 'rgba(255,200,90,' + (.28 * wx.night) + ')'); }); }
+    Object.keys(LAMP).forEach((j) => { const L = LAMP[j], lx = L.x, ly = L.y; if (lx < -120 || lx > W + 120) return;
+      D(lx, ly, 6, 'rgba(255,220,90,' + (.25 * wx.night) + ')');
+      if (!L.beam) { D(lx, ly, 10, 'rgba(255,190,80,' + (.18 * wx.night) + ')'); return; }
+      const a = Math.PI + Math.sin(t * 1.0) * .45; for (const off of [0, Math.PI]) { const aa = a + off, Ln = 300, w = .075, gg = g.createLinearGradient(lx, ly, lx + Math.cos(aa) * Ln, ly + Math.sin(aa) * Ln); gg.addColorStop(0, 'rgba(255,215,90,' + (.8 * wx.night) + ')'); gg.addColorStop(1, 'rgba(255,215,90,0)'); g.fillStyle = gg; g.beginPath(); g.moveTo(lx, ly); g.lineTo(lx + Math.cos(aa - w) * Ln, ly + Math.sin(aa - w) * Ln); g.lineTo(lx + Math.cos(aa + w) * Ln, ly + Math.sin(aa + w) * Ln); g.closePath(); g.fill(); } });
+    ves.forEach((v) => { if (v.big && v.sx > -20 && v.sx < W + 20 && v.a > .05) D(v.sx + v.d * 8, v.y - 9, 3, 'rgba(255,215,110,' + (.5 * wx.night * v.a) + ')'); });
     g.globalCompositeOperation = 'source-over';
   }
   markDraw(t);
