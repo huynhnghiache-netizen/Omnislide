@@ -133,7 +133,7 @@ const wx = { storm: 0, night: 0 }; let wTarget = { storm: 0, night: 0 };
 const T_SAIL = 6, T1 = 4, PA = 1 / (T1 + (T_SAIL - T1) / 2);
 const prof = (t) => t >= T_SAIL ? 1 : t <= T1 ? PA * t : PA * T1 + PA * (t - T1) - PA * (t - T1) * (t - T1) / (2 * (T_SAIL - T1));
 const speedAt = (t) => t >= T_SAIL ? 0 : t <= T1 ? 1 : 1 - (t - T1) / (T_SAIL - T1);
-function weatherFor(i) { const o = lastOdd(i); const w = o < 0 ? null : WEA[o]; return { storm: w === 'storm' ? 1 : 0, night: w === 'night' ? 1 : 0 }; }
+function weatherFor(i) { const o = lastOdd(i); let w = o < 0 ? null : WEA[o]; if (i === NS - 1 && w === 'storm') w = null; return { storm: w === 'storm' ? 1 : 0, night: w === 'night' ? 1 : 0 }; }
 const els = { cover: $('cover'), members: $('members'), endb: $('endb'), ribbon: $('ribbon'), place: $('place') };
 function hidePanels() { Object.values(els).forEach((e) => e.classList.remove('on')); $('mark').classList.remove('on'); $('hint').classList.remove('on'); }
 function showPanel() {
