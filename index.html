@@ -344,7 +344,12 @@ function isl7(cx, by, t) {
 }
 const ISL = [isl0, isl1, isl2, isl3, isl4, isl5, isl6, isl7];
 function island(j, cx, t) {
-  if (cx < -240 || cx > W + 280) return; const by = 130; g.save(); if (j === 7) g.globalAlpha = clamp(1 - (cx - 215) / 480, .2, 1); ISL[j](cx, by, t); g.restore();
+  if (cx < -240 || cx > W + 280) return; const by = 130; g.save(); if (j === 7) g.globalAlpha = clamp(1 - (cx - 215) / 480, .2, 1); ISL[j](cx, by, t);
+  // mặt nước phủ chân đảo + bóng đổ để đảo nằm hẳn trên biển
+  const a = mixa(mixa(COL.seaD[0], COL.seaS[0], wx.storm), COL.seaN[0], wx.night), b2 = mixa(mixa(COL.seaD[1], COL.seaS[1], wx.storm), COL.seaN[1], wx.night), x0 = j === 0 || j === 7 ? cx - 110 : cx - 100, x1 = j === 0 || j === 7 ? cx + 280 : cx + 110;
+  g.save(); g.globalAlpha *= .22; for (let r = 0; r < 4; r++) R(cx - 56 + r * 4, by + 5 + r * 2, 112 - r * 8, 2, '#06203a'); g.restore();
+  for (let x = x0; x < x1; x++) { const hh = Math.round(by - 1 + Math.sin((x + cam) * .22 + t * 3) * .8 + Math.sin((x + cam) * .09 + t * 1.7) * .6); for (let r = 0; r < 5; r++) R(x, hh + r, 1, 1, rgb(mixa(a, b2, (hh + r - HOR) / (H - HOR)))); if (Math.sin((x + cam) * .22 + t * 3) > .55) R(x, hh, 1, 1, 'rgba(235,250,255,.9)'); }
+  g.restore();
 }
 function markDraw(t) { if (!(state === 'docked' && !infoOpen && SL[idx].kind === 'info')) return; const M = MK[idx]; if (!M) return; const on = Math.floor(t * 2.4) % 2 === 0, bx = 215 + M.dx - 7, by = M.y - 7; R(bx - 1, by - 1, 16, 16, '#5a1608'); R(bx, by, 14, 14, on ? '#ffd23a' : '#fff4a0'); R(bx + 6, by + 2, 2, 7, '#3a0e04'); R(bx + 6, by + 10, 2, 2, '#3a0e04'); R(bx + 5, by + 15, 4, 2, '#5a1608'); R(bx + 6, by + 17, 2, 1, '#5a1608'); }
 
